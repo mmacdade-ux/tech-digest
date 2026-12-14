@@ -629,6 +629,11 @@
     "source": "The Verge",
     "title": "Cyberpunk 2077 packs a lot of fun into its discounted $20 price"
   },
+  "url:0786e71d42a925e32bb218d0fe29a5ac7502e3ce": {
+    "first_seen": "2026-12-14",
+    "source": "Hacker News",
+    "title": "Native macOS on OnePlus Pad 2 Pro"
+  },
   "url:07a257161687ddafe2347d979fe3aeacd54489d8": {
     "first_seen": "2026-07-10",
     "source": "RTINGS",
@@ -1143,6 +1148,11 @@
     "first_seen": "2026-08-07",
     "source": "Reddit",
     "title": "Intel just matched Apple Silicon. Seriously."
+  },
+  "url:0da6355b2ace67192506e29d999896dc6d742490": {
+    "first_seen": "2026-12-14",
+    "source": "MacRumors",
+    "title": "Apple Watch SE 3 Available at Black Friday Pricing, Starting at $179"
   },
   "url:0da6699179e958b81999935a735ab3406be044cb": {
     "first_seen": "2026-08-05",
@@ -2194,6 +2204,11 @@
     "source": "MacRumors",
     "title": "iPhone 18 Pro: Everything M6 Tells Us About the A20 Chip"
   },
+  "url:1a4e79a5012fd16299b10883fc68e44839ddcf50": {
+    "first_seen": "2026-12-14",
+    "source": "Hacker News",
+    "title": "Young viewers are losing interest in AI-made content"
+  },
   "url:1a6c1543f535d450cffc295987dd032689df0606": {
     "first_seen": "2026-09-14",
     "source": "Ars Technica",
@@ -3004,6 +3019,11 @@
     "source": "Engadget",
     "title": "Wired vs. wireless keyboards: Is there really a difference in performance?"
   },
+  "url:24e9c6dc58b3579eff82b9f49d24d32d627260f5": {
+    "first_seen": "2026-12-14",
+    "source": "Engadget",
+    "title": "The clever way you can turn any smartphone into a pocket-sized thermal camera"
+  },
   "url:250d56e98a6e4e6af1b7d48670413839d96625b9": {
     "first_seen": "2026-08-13",
     "source": "9to5Mac",
@@ -3368,6 +3388,11 @@
     "first_seen": "2026-11-09",
     "source": "Reddit",
     "title": "Nvidia CEO Jensen Huang's letter to staff about affair"
+  },
+  "url:292fc8532a3172e1bfaccb6b516088c3e7c44a32": {
+    "first_seen": "2026-12-14",
+    "source": "Hacker News",
+    "title": "CVE-2026-146431: Dropbear SSH Timing Leak Allows Extraction of Ecdsa Private Key"
   },
   "url:295a71e82792c4eb142ac9d3a648959ea3fdc1f2": {
     "first_seen": "2026-07-14",
@@ -4414,6 +4439,11 @@
     "source": "Hacker News",
     "title": "Mark Zuckerberg: \"Cambridge Analytica\" (2017)"
   },
+  "url:351b64f98fdb38dc95868ceabd500f86c8eca6ee": {
+    "first_seen": "2026-12-14",
+    "source": "MacRumors",
+    "title": "Two New Apple Pencils Expected Alongside Three New iPads Next Year"
+  },
   "url:352469072136b9797be88c71eb2867258e0d5493": {
     "first_seen": "2026-11-08",
     "source": "9to5Mac",
@@ -4498,6 +4528,11 @@
     "first_seen": "2026-12-09",
     "source": "Hacker News",
     "title": "Vega"
+  },
+  "url:35d517d6d28c09a2f3ac057da31ac546d5321c7d": {
+    "first_seen": "2026-12-14",
+    "source": "MacRumors",
+    "title": "Apple Reportedly Plans to Release These New Products by March"
   },
   "url:35dc91695d5dee44c75cb34865ccb277a31d276d": {
     "first_seen": "2026-10-11",
@@ -5774,6 +5809,11 @@
     "source": "Engadget",
     "title": "How To Send High-Quality Images And Videos From Android To iPhone"
   },
+  "url:44b0fc5439ae08eca297c77a50e1ad0efa34537b": {
+    "first_seen": "2026-12-14",
+    "source": "9to5Mac",
+    "title": "9to5Mac Overtime 094: A proof of concept"
+  },
   "url:44c50944f9bd86d09d43280c466d63db87e4ba0c": {
     "first_seen": "2026-09-04",
     "source": "Hacker News",
@@ -6689,10 +6729,20 @@
     "source": "RTINGS",
     "title": "JMGO N1S 4K Projector Review"
   },
+  "url:4fd03da1fb5e63cc9234d0634d24ac864ed06ca6": {
+    "first_seen": "2026-12-14",
+    "source": "MacRumors",
+    "title": "Apple Aims to Release These New Macs Next Year"
+  },
   "url:4fe0bc8f139a72943c63ec0a06fb2a47ddd9b18c": {
     "first_seen": "2026-10-17",
     "source": "Reddit",
     "title": "Qualcomm says rumors about Snapdragon 8 Elite Extreme Gen 6 overheating are 'inaccurate'"
+  },
+  "url:4fe17e090b07dfd1d48fc640b54e22cac8e40435": {
+    "first_seen": "2026-12-14",
+    "source": "Hacker News",
+    "title": "Ask HN: What are you working on? (December 2026)"
   },
   "url:4fe18159a96f14406f522b2bf2f086384878a765": {
     "first_seen": "2026-08-13",
@@ -9804,6 +9854,11 @@
     "source": "Engadget",
     "title": "Your Wi-Fi router can withstand more extreme temperatures than you think"
   },
+  "url:76cf78c5e11843d77641aae424b756fef07b5251": {
+    "first_seen": "2026-12-14",
+    "source": "Hacker News",
+    "title": "Checksums Won: Btrfs, Bcachefs, OpenZFS, XFS, NTFS and ReFS in Late 2026"
+  },
   "url:76cfee61f91f2857822098aa7953b41067dac599": {
     "first_seen": "2026-09-13",
     "source": "The Verge",
@@ -10494,6 +10549,11 @@
     "source": "Engadget",
     "title": "How to stop Meta training its AI models on your smart glasses' visual data"
   },
+  "url:7fcfb31293aff1803e44be919f9ad689ad1d2e81": {
+    "first_seen": "2026-12-14",
+    "source": "Engadget",
+    "title": "What happens when you plug too many things into your USB ports"
+  },
   "url:7fd124fc0beae605ef3479002c5a0a1a53dd4b01": {
     "first_seen": "2026-10-06",
     "source": "9to5Mac",
@@ -10993,6 +11053,11 @@
     "first_seen": "2026-10-03",
     "source": "Engadget",
     "title": "Meta wants people to build their own Muse gadgets, too"
+  },
+  "url:8664bcfeac301c98cc11278f92887675e4d191f4": {
+    "first_seen": "2026-12-14",
+    "source": "Engadget",
+    "title": "Why you need to stop blindly scanning public QR codes (and what to check first)"
   },
   "url:866d785c3f82402718753d51fb632413dc061469": {
     "first_seen": "2026-12-07",
@@ -14774,6 +14839,11 @@
     "source": "The Verge",
     "title": "The nation\u2019s largest school districts consider ditching Google Search"
   },
+  "url:b4412a361374b1d652d0f999f9490aef12eb813e": {
+    "first_seen": "2026-12-14",
+    "source": "Hacker News",
+    "title": "I\u2019m leaving Canonical and planning to support open source software in Namibia"
+  },
   "url:b44656eae50b86ee6a57100a172e63800c7c76b3": {
     "first_seen": "2026-10-28",
     "source": "9to5Mac",
@@ -17434,6 +17504,11 @@
     "source": "The Verge",
     "title": "Apple\u2019s new AirTags are back down to their best price"
   },
+  "url:d3f217c09bf6726a90eb56de00d926e8f3fc8633": {
+    "first_seen": "2026-12-14",
+    "source": "Hacker News",
+    "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release"
+  },
   "url:d43541c8849878a897082f3f33ebcb9e940d4610": {
     "first_seen": "2026-09-22",
     "source": "Reddit",
@@ -17503,6 +17578,11 @@
     "first_seen": "2026-09-22",
     "source": "RTINGS",
     "title": "Nike Quest 7 Running Shoe Review"
+  },
+  "url:d4e77fcda8fd8d0dbd93a712babace65dde669ae": {
+    "first_seen": "2026-12-14",
+    "source": "MacRumors",
+    "title": "iPhone Pro and Pro Max Rumored to Receive 'Major Overhaul' Next Year"
   },
   "url:d51c014098e1b8c68477aae8b16b9225892fd794": {
     "first_seen": "2026-10-31",
@@ -18133,6 +18213,11 @@
     "first_seen": "2026-12-13",
     "source": "Hacker News",
     "title": "Cat Petting Simulator"
+  },
+  "url:dd940153cd8c6dc07feb66be421eab12be4f071b": {
+    "first_seen": "2026-12-14",
+    "source": "Engadget",
+    "title": "How to find Wi-Fi dead zones in your home using a Samsung Galaxy phone"
   },
   "url:dd94d095ea31806ef9323bf9a4bc1b0dd4f5b1b7": {
     "first_seen": "2026-06-27",
@@ -18929,6 +19014,11 @@
     "source": "MacRumors",
     "title": "Accessory Deals This Weekend: Save on TVs, Headphones, and Smart Home Gear"
   },
+  "url:e69aa1a752a73cf363e4d047a4594a2757a83037": {
+    "first_seen": "2026-12-14",
+    "source": "MacRumors",
+    "title": "Missed Beats 360 on Black Friday? The $100 Discount Is Back"
+  },
   "url:e69eb14794455cd5102194b6dc98095b6ee7ed03": {
     "first_seen": "2026-08-27",
     "source": "Ars Technica",
@@ -19329,6 +19419,11 @@
     "source": "Engadget",
     "title": "The most popular streaming platforms in the US might not be what you think"
   },
+  "url:ec3733afd5bb8a2c5ea49e9e411227d15a4649ca": {
+    "first_seen": "2026-12-14",
+    "source": "Engadget",
+    "title": "What personal computers looked like in the '80s vs. today"
+  },
   "url:ec37f595ae561ef63badde56683bb1101c1f814a": {
     "first_seen": "2026-12-05",
     "source": "RTINGS",
@@ -19528,6 +19623,11 @@
     "first_seen": "2026-11-07",
     "source": "RTINGS",
     "title": "Sealy Posturepedic Pro Highland Manor Mattress Review"
+  },
+  "url:ee59797191313f70a33f935f8d5f6c8c1edb9ecc": {
+    "first_seen": "2026-12-14",
+    "source": "Engadget",
+    "title": "Never do these 10 things while on public Wi-Fi"
   },
   "url:ee5e94baa858f84a9dda5aa05c1d7fb960a844cf": {
     "first_seen": "2026-10-12",
@@ -20688,6 +20788,11 @@
     "first_seen": "2026-11-16",
     "source": "MacRumors",
     "title": "Early Apple Watch Black Friday Deals Arrive With Series 12 Hitting New Record Lows"
+  },
+  "url:fc30a00887375015f139044c3c0742ddac411695": {
+    "first_seen": "2026-12-14",
+    "source": "Engadget",
+    "title": "One leftover folder could be hogging gigabytes after a Windows 11 update"
   },
   "url:fc4021c6f648f7301a4e7136f0d7f8808929475b": {
     "first_seen": "2026-07-15",
