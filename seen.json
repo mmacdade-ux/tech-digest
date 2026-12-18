@@ -2464,6 +2464,11 @@
     "source": "Ars Technica",
     "title": "Review: The iPhone 18 Pro is Apple's coolest smartphone (but only literally)"
   },
+  "url:1da714473a3309819a24825dd3743096ae6dc817": {
+    "first_seen": "2026-12-18",
+    "source": "Engadget",
+    "title": "NYC passes bill limiting Amazon's control over delivery drivers"
+  },
   "url:1dac51b4aca8decb04358df5d67b1330db761063": {
     "first_seen": "2026-09-29",
     "source": "RTINGS",
@@ -3443,6 +3448,11 @@
     "first_seen": "2026-12-14",
     "source": "Hacker News",
     "title": "CVE-2026-146431: Dropbear SSH Timing Leak Allows Extraction of Ecdsa Private Key"
+  },
+  "url:2956c199b1d8b7303975c23b31c629aa376e6df7": {
+    "first_seen": "2026-12-18",
+    "source": "Hacker News",
+    "title": "Magnolia, a free post-quantum CA operated in Europe"
   },
   "url:2959b691e29d0f1434bfc10c414ce1210fca96e8": {
     "first_seen": "2026-12-15",
@@ -4748,6 +4758,11 @@
     "first_seen": "2026-10-20",
     "source": "Reddit",
     "title": "Your HomePod has a colorful new party trick: how to enable Sound Glow"
+  },
+  "url:378c5fc4fee3707b602ac1bcfc9bc5ce41073592": {
+    "first_seen": "2026-12-18",
+    "source": "The Verge",
+    "title": "NYC passes Delivery Protection Act that would limit Amazon\u2019s third-party deliveries"
   },
   "url:37938fc8163d31b760bc8ad018d1c6860a615e04": {
     "first_seen": "2026-11-19",
@@ -8254,6 +8269,11 @@
     "source": "Engadget",
     "title": "Your desktop's front USB ports may be slowing down every device you plug into them"
   },
+  "url:61634b92e5c411e7c6bb6945780aed06e823c2f1": {
+    "first_seen": "2026-12-18",
+    "source": "The Verge",
+    "title": "Googlebooks are getting a new Apps Lab for running Linux apps"
+  },
   "url:618945d19b487e2a3f4037fb6e37419b6c611208": {
     "first_seen": "2026-11-05",
     "source": "Reddit",
@@ -8488,6 +8508,11 @@
     "first_seen": "2026-07-06",
     "source": "Ars Technica",
     "title": "NRC is (sort of) getting rid of \"as low as reasonably achievable\" standard"
+  },
+  "url:64d471fa98d566ab7c9ebc168bc8e4f001078f38": {
+    "first_seen": "2026-12-18",
+    "source": "9to5Mac",
+    "title": "9to5Mac Daily: December 17, 2026 \u2013 What\u2019s next for Vision Pro?"
   },
   "url:64e738ae7bbbb30caeb142d220f7404b4a35c11d": {
     "first_seen": "2026-11-21",
@@ -9238,6 +9263,11 @@
     "first_seen": "2026-09-04",
     "source": "Hacker News",
     "title": "Statichost.eu \u2013 European static site hosting"
+  },
+  "url:6e037fee46f1cb5e7ddf2dd3b8feb1a465dc5c6f": {
+    "first_seen": "2026-12-18",
+    "source": "The Verge",
+    "title": "Netflix will stream the World Cup in 2030 and 2034"
   },
   "url:6e119de75e5160b3a4b742c491833780854d8df4": {
     "first_seen": "2026-11-02",
@@ -11074,6 +11104,11 @@
     "source": "Engadget",
     "title": "These useful accessories help extend your HDMI setup on a budget"
   },
+  "url:843ec9fbe814f420459716d2b2c40137d3ee0eb5": {
+    "first_seen": "2026-12-18",
+    "source": "MacRumors",
+    "title": "AirPods Pro Hearing Aid Feature Launches in Mexico"
+  },
   "url:845ad8f9d760574549c9128c07912c2f3beea104": {
     "first_seen": "2026-12-04",
     "source": "RTINGS",
@@ -11179,6 +11214,11 @@
     "source": "RTINGS",
     "title": "Nothing Headphone (1) Pro Headphones Review"
   },
+  "url:8590f9f1609fcd47500538410206e0644dd2aac7": {
+    "first_seen": "2026-12-18",
+    "source": "Hacker News",
+    "title": "USB Lidar"
+  },
   "url:859102bdbec855c402e119eb5b39d4deefa2d5f9": {
     "first_seen": "2026-07-10",
     "source": "9to5Mac",
@@ -11218,6 +11258,11 @@
     "first_seen": "2026-09-13",
     "source": "9to5Mac",
     "title": "Apple nailed iPhone Duo split screen, even as iPad multitasking feels convoluted"
+  },
+  "url:860aeb5b8ce93cdfe9df579f9ce10a947dfa185e": {
+    "first_seen": "2026-12-18",
+    "source": "9to5Mac",
+    "title": "Apple TV just had its biggest year yet: Here\u2019s what you might have missed"
   },
   "url:8617498ef8a30ebf6e10e98b6c7fb5412459452d": {
     "first_seen": "2026-06-21",
@@ -12709,6 +12754,11 @@
     "source": "RTINGS",
     "title": "Helix Midnight Elite Mattress Review"
   },
+  "url:96464619f3add328608a8683c682695e782a981e": {
+    "first_seen": "2026-12-18",
+    "source": "MacRumors",
+    "title": "Apple Releases Safari Technology Preview 259 With Bug Fixes and Performance Improvements"
+  },
   "url:96558f7f942581ace08ae3dbff7506e72b86a374": {
     "first_seen": "2026-09-16",
     "source": "MacRumors",
@@ -12878,6 +12928,11 @@
     "first_seen": "2026-08-04",
     "source": "MacRumors",
     "title": "Telegram CEO Says Extortionist Manipulated Apple Into App Store Removal"
+  },
+  "url:98485e87b11cdb2c052815fea5373b2c526ad272": {
+    "first_seen": "2026-12-18",
+    "source": "Hacker News",
+    "title": "Claude Conjectures"
   },
   "url:9852362f6307971e6ecddbb015f76a841f24e8c6": {
     "first_seen": "2026-09-19",
@@ -13553,6 +13608,11 @@
     "first_seen": "2026-11-02",
     "source": "9to5Mac",
     "title": "Weekend Apple deals: Apple Watch Ultra 4, AirTag 2, MacBooks, AirPods, more"
+  },
+  "url:a1b85d86186e130970a03f51f7c165e8bc44bc9e": {
+    "first_seen": "2026-12-18",
+    "source": "9to5Mac",
+    "title": "iOS 27.4 changes, Vision Pro stock dwindles, Apple Home Collection hands-on"
   },
   "url:a1c03e8fc1639491a3020aef3926c4fd32808172": {
     "first_seen": "2026-10-20",
@@ -14929,6 +14989,11 @@
     "source": "Ars Technica",
     "title": "California to chatbot-weary customers: Starting in 2027, you can demand a human agent"
   },
+  "url:b2038f33b6766e3989363e25290f36838e87182f": {
+    "first_seen": "2026-12-18",
+    "source": "Hacker News",
+    "title": "Keycloak authentication bypass/account takeover vulnerability"
+  },
   "url:b2196d54740f007f0e0ca23df8ff007ffbbda4db": {
     "first_seen": "2026-11-08",
     "source": "Hacker News",
@@ -14983,6 +15048,11 @@
     "first_seen": "2026-10-04",
     "source": "Engadget",
     "title": "You should avoid using a screen protector on your MacBook \u2014 here's why"
+  },
+  "url:b2935d86292ca82d7cb2edb5f48bdbf36a1fbf9c": {
+    "first_seen": "2026-12-18",
+    "source": "Hacker News",
+    "title": "Go 1.28 Release Candidate is released"
   },
   "url:b2be9e11ad8aa556c9c530152f21384e85ea9f5e": {
     "first_seen": "2026-07-16",
@@ -15819,6 +15889,11 @@
     "source": "Hacker News",
     "title": "Shutting down our public encrypted DNS"
   },
+  "url:bd3e74422fd5e28248d6b0fa789494c54e88ca0b": {
+    "first_seen": "2026-12-18",
+    "source": "Engadget",
+    "title": "Scout Motors will manufacture an Audi vehicle in the US"
+  },
   "url:bd422ac2485ed946b64c428c0f620b60cb2ead0c": {
     "first_seen": "2026-07-21",
     "source": "Engadget",
@@ -16498,6 +16573,11 @@
     "first_seen": "2026-12-09",
     "source": "Hacker News",
     "title": "Un cri de C\u0153ur chiffr\u00e9: restricting LLM usage for cryptography research is bad"
+  },
+  "url:c4d71b6b233eac64bb84256b35b641e74a6565f0": {
+    "first_seen": "2026-12-18",
+    "source": "9to5Mac",
+    "title": "WhatsApp is bringing official Harry Potter chat themes to the iPhone app"
   },
   "url:c4db33927796c16f1e9d025fa6fcbce811120fdf": {
     "first_seen": "2026-10-11",
@@ -17269,6 +17349,11 @@
     "source": "Hacker News",
     "title": "Don't Trust People Who Talk Like This"
   },
+  "url:cdc41b42f54c7b298a06e69b7b5e49a4fab8aa2b": {
+    "first_seen": "2026-12-18",
+    "source": "The Verge",
+    "title": "Congress found a guy they\u2019re madder at than Jensen Huang"
+  },
   "url:cdc4b9cd018aa8ad93e72e4fa35636a390dac437": {
     "first_seen": "2026-06-20",
     "source": "Reddit",
@@ -17538,6 +17623,11 @@
     "first_seen": "2026-07-30",
     "source": "The Verge",
     "title": "Apple\u2019s iPhone and Mac sales keep growing despite RAM shortages"
+  },
+  "url:d0454e43e9c1a0205d99b7f8d18f698fe046478e": {
+    "first_seen": "2026-12-18",
+    "source": "RTINGS",
+    "title": "Cuisinart ClearView 4-quart AFC-4 Air Fryer Review"
   },
   "url:d060c743752d4adf8ba30618caffc132a7a1a0b3": {
     "first_seen": "2026-07-21",
@@ -19059,6 +19149,11 @@
     "source": "The Verge",
     "title": "Nielsen is leaning more on wearables to hear what people are watching"
   },
+  "url:e2f418501409b20c252581082a8e13ea16f28f09": {
+    "first_seen": "2026-12-18",
+    "source": "The Verge",
+    "title": "Dreame drops out of CES 2027 amid signs of financial trouble"
+  },
   "url:e30b1d23bafc1d279f3f4275e8da3dcd8cc8a137": {
     "first_seen": "2026-07-14",
     "source": "RTINGS",
@@ -19604,6 +19699,11 @@
     "source": "Reddit",
     "title": "ASRock Radeon RX 7900 XT/XTX owners report bricked GPUs after official VBIOS update"
   },
+  "url:ea1cc6005f3688ddd80caa12730f1014adea3bd8": {
+    "first_seen": "2026-12-18",
+    "source": "Hacker News",
+    "title": "1Password autofill leaked name, email and partial card numbers"
+  },
   "url:ea20396cb6e63529e9ea6b0c509a907730d7be39": {
     "first_seen": "2026-07-20",
     "source": "9to5Mac",
@@ -19758,6 +19858,11 @@
     "first_seen": "2026-10-27",
     "source": "Engadget",
     "title": "The most popular streaming platforms in the US might not be what you think"
+  },
+  "url:ec20de4376eeaa1d276bd4be793f8c14a241b1da": {
+    "first_seen": "2026-12-18",
+    "source": "Hacker News",
+    "title": "Mistral 5 Nano and Flash"
   },
   "url:ec3733afd5bb8a2c5ea49e9e411227d15a4649ca": {
     "first_seen": "2026-12-14",
@@ -21168,6 +21273,11 @@
     "first_seen": "2026-10-14",
     "source": "Reddit",
     "title": "Qualcomm Statement on Trial Verdict Win | Qualcomm"
+  },
+  "url:fc9203db9cec056789846735a015bb0e49a9b673": {
+    "first_seen": "2026-12-18",
+    "source": "9to5Mac",
+    "title": "iFixit tears down the new iPad mini, finds welcome repairability improvements"
   },
   "url:fcb1ea9492814bb2ec0cae5436ffa261d1dc1f8f": {
     "first_seen": "2026-11-11",
